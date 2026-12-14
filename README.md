@@ -14,7 +14,7 @@ Standard LLM prompts frequently hallucinate arithmetic or return inconsistent pr
 ## Architecture
 
 ```mermaid
-fiowchart TD
+flowchart TD
     A[("Campaign Performance CSV<br/>(60 Web & CTV Contextual Campaigns)")] --> B["Deterministic Python Tools (pandas)"]
     B --> C["get_category_performance()<br/>Aggregates CTR, VCR & ROAS by Vertical"]
     B --> D["detect_campaign_anomalies()<br/>Flags High-Spend / Sub-0.3% CTR Outliers"]
