@@ -58,7 +58,7 @@ flowchart TD
 
 1. **Clone & install dependencies:**
    ```bash
-   git clone https://github.com/<your-username>/contextual-campaign-insight-agent.git
+   git clone https://github.com/James-Hayward/contextual-campaign-insight-agent.git
    cd contextual-campaign-insight-agent
    pip install -r requirements.txt
    ```
